@@ -1,4 +1,9 @@
-# openIMIS Frontend Claim Nepali customizations module
+# HealthFlow Frontend Claim Nepali customizations module
+
+> **HealthFlow Payer System — Egypt context**
+>
+> This repository is maintained under [HealthFlow Payer System](https://github.com/HealthFlow-Payer-System), an Egypt-focused health-insurance platform built on openIMIS foundations. Egypt-specific localization is applied at the assembly and module boundaries; consult the repository-specific configuration and deployment documentation for the capabilities enabled here.
+
 This repository holds the files of the openIMIS Frontend Claim Nepali customizations module.
 It is dedicated to be bootstrap development of [openimis-fe_js](https://github.com/openimis/openimis-fe_js) modules, providing customizations of the reference openimis-fe-claim_js module.
 
